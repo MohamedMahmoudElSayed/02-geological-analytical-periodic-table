@@ -6,6 +6,15 @@ An interactive 118-element method-selection reference for geological materials, 
 
 Open [`index.html`](index.html) in a modern browser. The project is a self-contained HTML page with no build step or external JavaScript dependencies.
 
+## 🚀 Launch Application
+
+[▶️ RUN ]
+
+https://mohamedmahmoudelsayed.github.io/02-geological-analytical-periodic-table/
+
+Open the interactive application directly in your browser.
+
+
 ## GitHub Pages
 
 To host the page, open **Settings > Pages**, choose **Deploy from a branch**, select the default branch and `/ (root)`, then save.
